@@ -1,12 +1,14 @@
 import java.util.Scanner;
 public class Initial {
     public static void main(String[] args) {
-        // System.out.println("Java is a popular programming language, created in 1995.");
-        // String initialString = "Java is a popular programming language, created in 1995.";
-        // System.out.println("The content of String Variable->(initialString) is: " + initialString);
-        // System.out.print(initialString);
-        // System.out.println("print() and println()   methods in Java are used to print the output to the console. The difference between print() and println() is that print() prints the output on the same line, whereas println() prints the output on a new line.");
-            Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
+        /* 
+        System.out.println("Java is a popular programming language, created in 1995.");
+        String initialString = "Java is a popular programming language, created in 1995.";
+        System.out.println("The content of String Variable->(initialString) is: " + initialString);
+        System.out.print(initialString);
+        System.out.println("print() and println()   methods in Java are used to print the output to the console. The difference between print() and println() is that print() prints the output on the same line, whereas println() prints the output on a new line.");
+           */ 
         System.out.print("Enter first number: ");
             
             int num1 = scanner.nextInt();
