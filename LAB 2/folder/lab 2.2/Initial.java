@@ -5,10 +5,16 @@ public class Initial {
         // System.out.println("The content of String Variable->(initialString) is: " + initialString);
         // System.out.print(initialString);
         // System.out.println("print() and println()   methods in Java are used to print the output to the console. The difference between print() and println() is that print() prints the output on the same line, whereas println() prints the output on a new line.");
-        System.out.println("The two number addition is: " + (2+3));
-        System.out.println("The two number multiplication is: " + (2*4));
-        System.out.println("The two number subtraction is: " + (10-5));
-        System.out.println("The two number division is: " + (10/2));
-        System.out.println("The two number modulo is: " + (10%2));
+
+            int addition = 2 + 3;
+            int multiplication = 2 * 4;
+            int subtraction = 10 - 5;
+            int division = 10 / 2;
+            int modulo = 10 % 2;
+        System.out.println("The two number addition is: " + addition);
+        System.out.println("The two number multiplication is: " + multiplication);
+        System.out.println("The two number subtraction is: " + subtraction);
+        System.out.println("The two number division is: " + division);
+        System.out.println("The two number modulo is: " + modulo);
     }
 }
