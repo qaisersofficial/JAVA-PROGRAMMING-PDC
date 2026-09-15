@@ -139,6 +139,14 @@ public class Initial {
     //     }
     //     System.out.println("Your electricity bill is: " + ElectricityBill);
         
+        System.out.print("Enter a number to print its table: ");
+        int number = scanner.nextInt();
+        System.out.print("how much times the table of " + number + "you wanted to print: ");
+        int times = scanner.nextInt();
+        for (int i = 1; i <= times; i++) {
+            System.out.println(number + " x " + i + " = " + (number * i));
+        }
+    
         
     }
 }
