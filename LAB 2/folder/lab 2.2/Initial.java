@@ -50,5 +50,8 @@ public class Initial {
         // System.out.println(UpperCaseAlphabets.concat(" " + lowerCaseAlphabets)); // string concatenation using concat() method
 
         // System.out.println("\f We are\n coding in \t Java \t programming\r language.");
+
+        String message = "We are coding in Java programming language.";
+        System.out.println("message variable contains: " + message);
     }
 }
