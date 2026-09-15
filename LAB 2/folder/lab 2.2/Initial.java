@@ -104,12 +104,39 @@ public class Initial {
         // } else {
         //     ElectricityBill = (100 * 5.0) + (100 * 7.0) + (100 * 10.0) + ((ElectricityUnits - 300) * 15.0);
         // }
-    double ElectricityBill = ElectricityUnits <= 100 ? ElectricityUnits * 5.0
-                : ElectricityUnits <= 200 ? 500 + (ElectricityUnits - 100) * 7.0
-                : ElectricityUnits <= 300 ? 1200 + (ElectricityUnits - 200) * 10.0
-                : 2200 + (ElectricityUnits - 300) * 15.0;
+    // double ElectricityBill = ElectricityUnits <= 100 ? ElectricityUnits * 5.0
+    //             : ElectricityUnits <= 200 ? 500 + (ElectricityUnits - 100) * 7.0
+    //             : ElectricityUnits <= 300 ? 1200 + (ElectricityUnits - 200) * 10.0
+    //             : 2200 + (ElectricityUnits - 300) * 15.0;
         
 
+    double ElectricityBill;
+
+        switch (Integer.compare(ElectricityUnits, 100)) {
+            case 0:
+            case 1:
+                ElectricityBill = ElectricityUnits * 5.0;
+                break;
+            default:
+                switch (Integer.compare(ElectricityUnits, 200)) {
+                    case 0:
+                    case 1:
+                        ElectricityBill = 500 + (ElectricityUnits - 100) * 7.0;
+                        break;
+                    default:
+                        switch (Integer.compare(ElectricityUnits, 300)) {
+                            case 0:
+                            case 1:
+                                ElectricityBill = 1200 + (ElectricityUnits - 200) * 10.0;
+                                break;
+                            default:
+                                ElectricityBill = 2200 + (ElectricityUnits - 300) * 15.0;
+                                break;
+                        }
+                        break;
+                }
+                break;
+        }
         System.out.println("Your electricity bill is: " + ElectricityBill);
         
         
