@@ -84,7 +84,14 @@ public class Initial {
         System.out.println("Your OTP is: " + otp);
         */
         
-        System.out.print("Enter your units: ");
+        /* Calculate electricity bill */
+        /* The electricity bill is calculated based on the following slab rates:
+         * - First 100 units: Rs. 5/unit
+         * - Next 100 units (101-200): Rs. 7/unit
+         * - Next 100 units (201-300): Rs. 10/unit
+         * - Beyond 300 units: Rs. 15/unit
+         */
+         System.out.print("Enter your units: ");
         int ElectricityUnits = scanner.nextInt();
 
         double ElectricityBill = 0.0;
