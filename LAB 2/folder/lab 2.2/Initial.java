@@ -1,7 +1,7 @@
-import java.util.Scanner;
+// import java.util.Scanner;
 public class Initial {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        // Scanner scanner = new Scanner(System.in);
         /* 
         System.out.println("Java is a popular programming language, created in 1995.");
         String initialString = "Java is a popular programming language, created in 1995.";
@@ -9,23 +9,26 @@ public class Initial {
         System.out.print(initialString);
         System.out.println("print() and println()   methods in Java are used to print the output to the console. The difference between print() and println() is that print() prints the output on the same line, whereas println() prints the output on a new line.");
            */ 
-        System.out.print("Enter first number: ");
+        // System.out.print("Enter first number: ");
             
-            int num1 = scanner.nextInt();
-        System.out.print("Enter second number: ");
-            int num2 = scanner.nextInt();
-            int addition = num1 + num2;
-            // int  num3 = 4;
-            // int num3 = scanner.nextInt();
-            int multiplication = num1 * num2;
-            // int num4 = 10, num5 = 5;
-            int subtraction = num1 - num2;
-            int division = num1 / num2;
-            int modulo = num1 % num2;
-        System.out.println("The two number addition is: " + addition);
-        System.out.println("The two number multiplication is: " + multiplication);
-        System.out.println("The two number subtraction is: " + subtraction);
-        System.out.println("The two number division is: " + division);
-        System.out.println("The two number modulo is: " + modulo);
+        //     int num1 = scanner.nextInt();
+        // System.out.print("Enter second number: ");
+        //     int num2 = scanner.nextInt();
+        //     int addition = num1 + num2;
+        //     // int  num3 = 4;
+        //     // int num3 = scanner.nextInt();
+        //     int multiplication = num1 * num2;
+        //     // int num4 = 10, num5 = 5;
+        //     int subtraction = num1 - num2;
+        //     int division = num1 / num2;
+        //     int modulo = num1 % num2;
+        // System.out.println("The two number addition is: " + addition);
+        // System.out.println("The two number multiplication is: " + multiplication);
+        // System.out.println("The two number subtraction is: " + subtraction);
+        // System.out.println("The two number division is: " + division);
+        // System.out.println("The two number modulo is: " + modulo);
+        String alphabets = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        System.out.println("The content of String Variable->(alphabets) is: " + alphabets);
+        System.out.println("The length of String Variable->(alphabets) is: " + alphabets.length());
     }
 }
