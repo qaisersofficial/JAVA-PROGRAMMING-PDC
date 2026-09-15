@@ -1,9 +1,9 @@
-// import java.util.Scanner;
-import java.security.SecureRandom;
+import java.util.Scanner;
+// import java.security.SecureRandom;
 
 public class Initial {
     public static void main(String[] args) {
-        // Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
         /* 
         System.out.println("Java is a popular programming language, created in 1995.");
         String initialString = "Java is a popular programming language, created in 1995.";
@@ -83,6 +83,22 @@ public class Initial {
         String otp = otpBuilder.toString();
         System.out.println("Your OTP is: " + otp);
         */
+        
+        System.out.print("Enter your units: ");
+        int ElectricityUnits = scanner.nextInt();
+
+        double ElectricityBill = 0.0;
+        if (ElectricityUnits <= 100) {
+            ElectricityBill = ElectricityUnits * 5.0;
+        } else if (ElectricityUnits <= 200) {
+            ElectricityBill = (100 * 5.0) + ((ElectricityUnits - 100) * 7.0);
+        } else if (ElectricityUnits <= 300) {
+            ElectricityBill = (100 * 5.0) + (100 * 7.0) + ((ElectricityUnits - 200) * 10.0);
+        } else {
+            ElectricityBill = (100 * 5.0) + (100 * 7.0) + (100 * 10.0) + ((ElectricityUnits - 300) * 15.0);
+        }
+
+        System.out.println("Your electricity bill is: " + ElectricityBill);
         
         
     }
