@@ -91,8 +91,8 @@ public class Initial {
          * - Next 100 units (201-300): Rs. 10/unit
          * - Beyond 300 units: Rs. 15/unit
          */
-         System.out.print("Enter your units: ");
-        int ElectricityUnits = scanner.nextInt();
+        //  System.out.print("Enter your units: ");
+        // int ElectricityUnits = scanner.nextInt();
 
         // double ElectricityBill = 0.0;
         // if (ElectricityUnits <= 100) {
@@ -110,34 +110,34 @@ public class Initial {
     //             : 2200 + (ElectricityUnits - 300) * 15.0;
         
 
-    double ElectricityBill;
+    // double ElectricityBill;
 
-        switch (Integer.compare(ElectricityUnits, 100)) {
-            case 0:
-            case 1:
-                ElectricityBill = ElectricityUnits * 5.0;
-                break;
-            default:
-                switch (Integer.compare(ElectricityUnits, 200)) {
-                    case 0:
-                    case 1:
-                        ElectricityBill = 500 + (ElectricityUnits - 100) * 7.0;
-                        break;
-                    default:
-                        switch (Integer.compare(ElectricityUnits, 300)) {
-                            case 0:
-                            case 1:
-                                ElectricityBill = 1200 + (ElectricityUnits - 200) * 10.0;
-                                break;
-                            default:
-                                ElectricityBill = 2200 + (ElectricityUnits - 300) * 15.0;
-                                break;
-                        }
-                        break;
-                }
-                break;
-        }
-        System.out.println("Your electricity bill is: " + ElectricityBill);
+    //     switch (Integer.compare(ElectricityUnits, 100)) {
+    //         case 0:
+    //         case 1:
+    //             ElectricityBill = ElectricityUnits * 5.0;
+    //             break;
+    //         default:
+    //             switch (Integer.compare(ElectricityUnits, 200)) {
+    //                 case 0:
+    //                 case 1:
+    //                     ElectricityBill = 500 + (ElectricityUnits - 100) * 7.0;
+    //                     break;
+    //                 default:
+    //                     switch (Integer.compare(ElectricityUnits, 300)) {
+    //                         case 0:
+    //                         case 1:
+    //                             ElectricityBill = 1200 + (ElectricityUnits - 200) * 10.0;
+    //                             break;
+    //                         default:
+    //                             ElectricityBill = 2200 + (ElectricityUnits - 300) * 15.0;
+    //                             break;
+    //                     }
+    //                     break;
+    //             }
+    //             break;
+    //     }
+    //     System.out.println("Your electricity bill is: " + ElectricityBill);
         
         
     }
