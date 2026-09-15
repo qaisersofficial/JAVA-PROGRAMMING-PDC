@@ -1,9 +1,9 @@
-import java.util.Scanner;
+// import java.util.Scanner;
 import java.security.SecureRandom;
 
 public class Initial {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        // Scanner scanner = new Scanner(System.in);
         /* 
         System.out.println("Java is a popular programming language, created in 1995.");
         String initialString = "Java is a popular programming language, created in 1995.";
@@ -56,22 +56,22 @@ public class Initial {
         // String message = "We are coding in Java programming language.";
         // System.out.println("message variable contains: " + message);
 
-        System.out.print("Enter first number: ");
-        int a = scanner.nextInt();
-        System.out.print("Enter second number: ");
-        int b = scanner.nextInt();
-        System.out.println("The max of both value entered is: " + Math.max(a, b));
-        System.out.println("The min of both value entered is: " + Math.min(a, b));
-        System.out.println("The square root of first value entered is: " + Math.sqrt(a));
-        System.out.println("The square root of second value entered is: " + Math.sqrt(b));
-        System.out.println("The power of first value entered to the second value entered is: " + Math.pow(a, b));
-        System.out.println("The absolute value of first value entered is: " + Math.abs(a));
-        System.out.println("The absolute value of second value entered is: " + Math.abs(b));
-        System.out.println("The random number generated is: " + Math.random());
-        System.out.println("The random number generated between 0 and 100 is: " + (int)(Math.random() * 100));
-        System.out.println("The random number generated between 0 and 1000 is: " + (int)(Math.random() * 1000));
-        System.out.println("The random number generated between 0 and 10000 is: " + (int)(Math.random() * 10000));
-        System.out.println("The random number generated between 0 and 100000 is: " + (int)(Math.random() * 100000));
+        // System.out.print("Enter first number: ");
+        // int a = scanner.nextInt();
+        // System.out.print("Enter second number: ");
+        // int b = scanner.nextInt();
+        // System.out.println("The max of both value entered is: " + Math.max(a, b));
+        // System.out.println("The min of both value entered is: " + Math.min(a, b));
+        // System.out.println("The square root of first value entered is: " + Math.sqrt(a));
+        // System.out.println("The square root of second value entered is: " + Math.sqrt(b));
+        // System.out.println("The power of first value entered to the second value entered is: " + Math.pow(a, b));
+        // System.out.println("The absolute value of first value entered is: " + Math.abs(a));
+        // System.out.println("The absolute value of second value entered is: " + Math.abs(b));
+        // System.out.println("The random number generated is: " + Math.random());
+        // System.out.println("The random number generated between 0 and 100 is: " + (int)(Math.random() * 100));
+        // System.out.println("The random number generated between 0 and 1000 is: " + (int)(Math.random() * 1000));
+        // System.out.println("The random number generated between 0 and 10000 is: " + (int)(Math.random() * 10000));
+        // System.out.println("The random number generated between 0 and 100000 is: " + (int)(Math.random() * 100000));
 
         SecureRandom secureRandom = new SecureRandom();
         String alphabet = "AB67CDEFGHIJKLMNOPQRSTUVWXYZ12345abcdefghijklmnopqrstuvwxyz089";

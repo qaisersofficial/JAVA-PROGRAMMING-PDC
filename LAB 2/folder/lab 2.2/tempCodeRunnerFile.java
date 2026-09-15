@@ -1,1 +1,16 @@
-is
+ // System.out.print("Enter first number: ");
+        // int a = scanner.nextInt();
+        // System.out.print("Enter second number: ");
+        // int b = scanner.nextInt();
+        // System.out.println("The max of both value entered is: " + Math.max(a, b));
+        // System.out.println("The min of both value entered is: " + Math.min(a, b));
+        // System.out.println("The square root of first value entered is: " + Math.sqrt(a));
+        // System.out.println("The square root of second value entered is: " + Math.sqrt(b));
+        // System.out.println("The power of first value entered to the second value entered is: " + Math.pow(a, b));
+        // System.out.println("The absolute value of first value entered is: " + Math.abs(a));
+        // System.out.println("The absolute value of second value entered is: " + Math.abs(b));
+        // System.out.println("The random number generated is: " + Math.random());
+        // System.out.println("The random number generated between 0 and 100 is: " + (int)(Math.random() * 100));
+        // System.out.println("The random number generated between 0 and 1000 is: " + (int)(Math.random() * 1000));
+        // System.out.println("The random number generated between 0 and 10000 is: " + (int)(Math.random() * 10000));
+        // System.out.println("The random number generated between 0 and 100000 is: " + (int)(Math.random() * 100000));
