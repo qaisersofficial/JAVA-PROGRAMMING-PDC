@@ -43,5 +43,10 @@ public class Initial {
         System.out.println("The character at index 15 of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.charAt(25));
         System.out.println("The upper case of string Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.toUpperCase());
         System.out.println("The index of the first occurrence of 'a' in the string Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.indexOf('d'));
+
+        System.out.println("The result of comparing the two strings is: " + UpperCaseAlphabets.equals(lowerCaseAlphabets));
+
+        System.out.println(UpperCaseAlphabets + " " + lowerCaseAlphabets); // string concatenation
+        System.out.println(UpperCaseAlphabets.concat(" " + lowerCaseAlphabets)); // string concatenation using concat() method
     }
 }
