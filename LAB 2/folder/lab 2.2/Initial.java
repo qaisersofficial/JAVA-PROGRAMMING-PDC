@@ -185,7 +185,7 @@ public class Initial {
         // }
 
         /* problem: prepare a shop's daily sales report using arrays. */
-        String[] products = { "Bread", "Milk", "Eggs", "Rice", "Apples" };
+        String[] products = new String[] { "Bread", "Milk", "Eggs", "Rice", "Apples" };
         double[] prices = { 120.0, 180.0, 300.0, 250.0, 220.0 };
         int[] quantitiesSold = { 8, 12, 5, 7, 10 };
         double totalSales = 0.0;
