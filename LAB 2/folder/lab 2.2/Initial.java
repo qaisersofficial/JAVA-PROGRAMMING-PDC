@@ -73,6 +73,7 @@ public class Initial {
         // System.out.println("The random number generated between 0 and 10000 is: " + (int)(Math.random() * 10000));
         // System.out.println("The random number generated between 0 and 100000 is: " + (int)(Math.random() * 100000));
 
+        /* Generate a secure random OTP 
         SecureRandom secureRandom = new SecureRandom();
         String alphabet = "AB67CDEFGHIJKLMNOPQRSTUVWXYZ12345abcdefghijklmnopqrstuvwxyz089";
         StringBuilder otpBuilder = new StringBuilder(6);
@@ -81,6 +82,7 @@ public class Initial {
         }
         String otp = otpBuilder.toString();
         System.out.println("Your OTP is: " + otp);
+        */
         
         
     }
