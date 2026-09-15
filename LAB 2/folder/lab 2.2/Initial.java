@@ -30,5 +30,10 @@ public class Initial {
         String alphabets = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
         System.out.println("The content of String Variable->(alphabets) is: " + alphabets);
         System.out.println("The length of String Variable->(alphabets) is: " + alphabets.length());
+        System.out.println("The character at index 5 of String Variable->(alphabets) is: " + alphabets.charAt(5));
+        System.out.println("The character at index 10 of String Variable->(alphabets) is: " + alphabets.charAt(10));
+        System.out.println("The character at index 15 of String Variable->(alphabets) is: " + alphabets.charAt(15));
+        System.out.println("The lower case of string Variable->(alphabets) is: " + alphabets.toLowerCase());
+        System.out.println("The index of the first occurrence of 'A' in the string Variable->(alphabets) is: " + alphabets.indexOf('A'));
     }
 }
