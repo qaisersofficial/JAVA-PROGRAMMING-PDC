@@ -94,16 +94,21 @@ public class Initial {
          System.out.print("Enter your units: ");
         int ElectricityUnits = scanner.nextInt();
 
-        double ElectricityBill = 0.0;
-        if (ElectricityUnits <= 100) {
-            ElectricityBill = ElectricityUnits * 5.0;
-        } else if (ElectricityUnits <= 200) {
-            ElectricityBill = (100 * 5.0) + ((ElectricityUnits - 100) * 7.0);
-        } else if (ElectricityUnits <= 300) {
-            ElectricityBill = (100 * 5.0) + (100 * 7.0) + ((ElectricityUnits - 200) * 10.0);
-        } else {
-            ElectricityBill = (100 * 5.0) + (100 * 7.0) + (100 * 10.0) + ((ElectricityUnits - 300) * 15.0);
-        }
+        // double ElectricityBill = 0.0;
+        // if (ElectricityUnits <= 100) {
+        //     ElectricityBill = ElectricityUnits * 5.0;
+        // } else if (ElectricityUnits <= 200) {
+        //     ElectricityBill = (100 * 5.0) + ((ElectricityUnits - 100) * 7.0);
+        // } else if (ElectricityUnits <= 300) {
+        //     ElectricityBill = (100 * 5.0) + (100 * 7.0) + ((ElectricityUnits - 200) * 10.0);
+        // } else {
+        //     ElectricityBill = (100 * 5.0) + (100 * 7.0) + (100 * 10.0) + ((ElectricityUnits - 300) * 15.0);
+        // }
+    double ElectricityBill = ElectricityUnits <= 100 ? ElectricityUnits * 5.0
+                : ElectricityUnits <= 200 ? 500 + (ElectricityUnits - 100) * 7.0
+                : ElectricityUnits <= 300 ? 1200 + (ElectricityUnits - 200) * 10.0
+                : 2200 + (ElectricityUnits - 300) * 15.0;
+        
 
         System.out.println("Your electricity bill is: " + ElectricityBill);
         
