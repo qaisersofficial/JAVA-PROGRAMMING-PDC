@@ -27,28 +27,28 @@ public class Initial {
         // System.out.println("The two number subtraction is: " + subtraction);
         // System.out.println("The two number division is: " + division);
         // System.out.println("The two number modulo is: " + modulo);
-        String UpperCaseAlphabets = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
-        String lowerCaseAlphabets = "abcdefghijklmnopqrstuvwxyz";
-        System.out.println("The content of String Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets);
-        System.out.println("The length of String Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.length());
-        System.out.println("The character at index 5 of String Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.charAt(5));
-        System.out.println("The character at index 10 of String Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.charAt(10));
-        System.out.println("The character at index 15 of String Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.charAt(15));
-        System.out.println("The lower case of string Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.toLowerCase());
-        System.out.println("The index of the first occurrence of 'A' in the string Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.indexOf('A'));
-        System.out.println("The content of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets);
-        System.out.println("The length of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.length());
-        System.out.println("The character at index 5 of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.charAt(16));
-        System.out.println("The character at index 10 of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.charAt(8));
-        System.out.println("The character at index 15 of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.charAt(25));
-        System.out.println("The upper case of string Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.toUpperCase());
-        System.out.println("The index of the first occurrence of 'a' in the string Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.indexOf('d'));
+        // String UpperCaseAlphabets = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        // String lowerCaseAlphabets = "abcdefghijklmnopqrstuvwxyz";
+        // System.out.println("The content of String Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets);
+        // System.out.println("The length of String Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.length());
+        // System.out.println("The character at index 5 of String Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.charAt(5));
+        // System.out.println("The character at index 10 of String Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.charAt(10));
+        // System.out.println("The character at index 15 of String Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.charAt(15));
+        // System.out.println("The lower case of string Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.toLowerCase());
+        // System.out.println("The index of the first occurrence of 'A' in the string Variable->(UpperCaseAlphabets) is: " + UpperCaseAlphabets.indexOf('A'));
+        // System.out.println("The content of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets);
+        // System.out.println("The length of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.length());
+        // System.out.println("The character at index 5 of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.charAt(16));
+        // System.out.println("The character at index 10 of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.charAt(8));
+        // System.out.println("The character at index 15 of String Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.charAt(25));
+        // System.out.println("The upper case of string Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.toUpperCase());
+        // System.out.println("The index of the first occurrence of 'a' in the string Variable->(lowerCaseAlphabets) is: " + lowerCaseAlphabets.indexOf('d'));
 
-        System.out.println("The result of comparing the two strings is: " + UpperCaseAlphabets.equals(lowerCaseAlphabets));
+        // System.out.println("The result of comparing the two strings is: " + UpperCaseAlphabets.equals(lowerCaseAlphabets));
 
-        System.out.println(UpperCaseAlphabets + " " + lowerCaseAlphabets); // string concatenation
-        System.out.println(UpperCaseAlphabets.concat(" " + lowerCaseAlphabets)); // string concatenation using concat() method
+        // System.out.println(UpperCaseAlphabets + " " + lowerCaseAlphabets); // string concatenation
+        // System.out.println(UpperCaseAlphabets.concat(" " + lowerCaseAlphabets)); // string concatenation using concat() method
 
-        System.out.println("\f We are\n coding in \t Java \t programming\r language.");
+        // System.out.println("\f We are\n coding in \t Java \t programming\r language.");
     }
 }
