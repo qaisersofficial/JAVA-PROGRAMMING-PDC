@@ -68,6 +68,24 @@ public class Queue {
 		return value;
 	}
 
+	// returns the front value without removing it.
+	public int peek() {
+		if (size == 0) {
+			throw new IllegalStateException("Queue is empty");
+		}
+		return elements[front];
+	}
+
+	// returns whether the queue is full.
+	public Boolean isFull() {
+		return size == elements.length;
+	}
+
+	// returns whether the queue is empty.
+	public Boolean isEmpty() {
+		return size == 0;
+	}
+
 	// converts the queue contents to text.
 	@Override
 	// marks this method as overriding the object method.
@@ -120,5 +138,8 @@ public class Queue {
 		showDequeue(queue);
 		// demonstrates removing the second value.
 		showDequeue(queue);
+		System.out.println("Peek: " + queue.peek());
+		System.out.println("Is full: " + queue.isFull());
+		System.out.println("Is empty: " + queue.isEmpty());
 	}
 }
