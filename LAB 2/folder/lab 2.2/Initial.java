@@ -1,9 +1,9 @@
-// import java.util.Scanner;
+import java.util.Scanner;
 // import java.security.SecureRandom;
 
 public class Initial {
     public static void main(String[] args) {
-        // Scanner scanner = new Scanner(System.in);
+        Scanner scanner = new Scanner(System.in);
         /*
          * System.out.println("Java is a popular programming language, created in 1995."
          * );
@@ -175,38 +175,37 @@ public class Initial {
         // }
         // System.out.println("Your electricity bill is: " + ElectricityBill);
 
-        // System.out.print("Enter a number to print its table: ");
-        // int number = scanner.nextInt();
-        // System.out.print("how much times the table of " + number + "you wanted to
-        // print: ");
-        // int times = scanner.nextInt();
-        // for (int i = 1; i <= times; i++) {
-        // System.out.println(number + " x " + i + " = " + (number * i));
-        // }
-
-        /* problem: prepare a shop's daily sales report using arrays. */
-        String[] products = new String[] { "Bread", "Milk", "Eggs", "Rice", "Apples" };
-        double[] prices = { 120.0, 180.0, 300.0, 250.0, 220.0 };
-        int[] quantitiesSold = { 8, 12, 5, 7, 10 };
-        double totalSales = 0.0;
-        int bestSellingIndex = 0;
-
-        System.out.println("Daily Shop Sales Report");
-        System.out.println("-".repeat(50));
-        for (int i = 0; i < products.length; i++) {
-            double productSales = prices[i] * quantitiesSold[i];
-            totalSales += productSales;
-
-            if (quantitiesSold[i] > quantitiesSold[bestSellingIndex]) {
-                bestSellingIndex = i;
-            }
-
-            System.out.printf("%-10s Quantity: %2d  Sales: Rs. %.2f%n",
-                    products[i], quantitiesSold[i], productSales);
+        System.out.print("Enter a number to print its table: ");
+        int number = scanner.nextInt();
+        System.out.print("how much times the table of " + number + " you wanted to  print: ");
+        int times = scanner.nextInt();
+        for (int i = 1; i <= times; i++) {
+        System.out.println(number + " x " + i + " = " + (number * i));
         }
 
-        System.out.printf("Total sales: Rs. %.2f%n", totalSales);
-        System.out.println("Best-selling product: " + products[bestSellingIndex]);
+        /* problem: prepare a shop's daily sales report using arrays. */
+        // String[] products = new String[] { "Bread", "Milk", "Eggs", "Rice", "Apples" };
+        // double[] prices = { 120.0, 180.0, 300.0, 250.0, 220.0 };
+        // int[] quantitiesSold = { 8, 12, 5, 7, 10 };
+        // double totalSales = 0.0;
+        // int bestSellingIndex = 0;
+
+        // System.out.println("Daily Shop Sales Report");
+        // System.out.println("-".repeat(50));
+        // for (int i = 0; i < products.length; i++) {
+        //     double productSales = prices[i] * quantitiesSold[i];
+        //     totalSales += productSales;
+
+        //     if (quantitiesSold[i] > quantitiesSold[bestSellingIndex]) {
+        //         bestSellingIndex = i;
+        //     }
+
+        //     System.out.printf("%-10s Quantity: %2d  Sales: Rs. %.2f%n",
+        //             products[i], quantitiesSold[i], productSales);
+        // }
+
+        // System.out.printf("Total sales: Rs. %.2f%n", totalSales);
+        // System.out.println("Best-selling product: " + products[bestSellingIndex]);
 
     }
 }
