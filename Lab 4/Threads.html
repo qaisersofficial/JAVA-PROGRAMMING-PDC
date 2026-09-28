@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Threads</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f4f6fb;
+            font-family: Arial, Helvetica, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 18px 0;
+            font-size: 40px;
+            color: #111;
+        }
+
+        .presentation {
+            width: 610px;
+            max-width: 95%;
+            margin: auto;
+            background: white;
+            border: 1px solid #ccc;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        /* Slideshare iframe area */
+        .iframe-wrapper {
+            position: relative;
+            width: 100%;
+            height: 515px;
+            overflow: hidden;
+        }
+
+        iframe {
+            width: 100%;
+            height: 515px;
+            border: none;
+            display: block;
+        }
+
+        /*
+            Hide:
+            1. View on Slideshare
+            2. Share button
+        */
+
+        .hide-left {
+            position: absolute;
+            left: 0;
+            bottom: 0;
+
+            width: 205px;
+            height: 37px;
+
+            background: white;
+            z-index: 10;
+        }
+
+        .hide-right {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+
+            width: 110px;
+            height: 37px;
+
+            background: white;
+            z-index: 10;
+        }
+
+        /* Our custom controls */
+
+        .controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            gap: 14px;
+
+            padding: 16px;
+
+            background: white;
+            border-top: 1px solid #ddd;
+        }
+
+        .controls button {
+            border: none;
+            border-radius: 7px;
+
+            padding: 12px 22px;
+
+            font-size: 15px;
+            font-weight: bold;
+
+            color: white;
+            background: #222;
+
+            cursor: pointer;
+        }
+
+        .controls button:hover {
+            background: #444;
+        }
+
+        /* Full Screen Button */
+
+        .fullscreen-btn {
+            background: #1769aa !important;
+        }
+
+        .fullscreen-btn:hover {
+            background: #0f578f !important;
+        }
+
+        /* Fullscreen presentation */
+
+        .presentation:fullscreen {
+            width: 100vw;
+            height: 100vh;
+
+            max-width: none;
+
+            border: none;
+            border-radius: 0;
+
+            background: #000;
+        }
+
+        .presentation:fullscreen .iframe-wrapper {
+            height: calc(100vh - 75px);
+        }
+
+        .presentation:fullscreen iframe {
+            height: calc(100vh - 75px);
+        }
+
+        .presentation:fullscreen .controls {
+            height: 75px;
+        }
+
+        /* Mobile */
+
+        @media (max-width: 650px) {
+
+            h1 {
+                font-size: 32px;
+            }
+
+            .presentation {
+                width: 95%;
+            }
+
+            .iframe-wrapper {
+                height: 450px;
+            }
+
+            iframe {
+                height: 450px;
+            }
+
+            .controls {
+                flex-wrap: wrap;
+            }
+
+            .controls button {
+                padding: 10px 15px;
+            }
+
+            .hide-right {
+                width: 95px;
+                height: 41px;
+            }
+
+            .hide-left {
+                width: 95px;
+                height: 41px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Threads</h1>
+
+    <div class="presentation" id="presentation">
+
+        <!-- Slideshare Presentation -->
+
+        <div class="iframe-wrapper">
+
+            <iframe
+                src="https://www.slideshare.net/slideshow/embed_code/key/62s0Sqs4x0IQw"
+                allowfullscreen>
+            </iframe>
+
+            <!-- Hide "View on Slideshare" -->
+
+            <div class="hide-left"></div>
+
+            <!-- Hide Share / Fullscreen area -->
+
+            <div class="hide-right"></div>
+
+        </div>
+
+
+        <!-- Custom Controls -->
+
+        <div class="controls">
+
+            <button
+                class="fullscreen-btn"
+                onclick="toggleFullscreen()">
+
+                ⛶ Full Screen
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script>
+
+        const presentation =
+            document.getElementById("presentation");
+
+
+        /* Fullscreen Function */
+
+        function toggleFullscreen() {
+
+            if (!document.fullscreenElement) {
+
+                presentation.requestFullscreen();
+
+            } else {
+
+                document.exitFullscreen();
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
