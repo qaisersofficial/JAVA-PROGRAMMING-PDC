@@ -5,7 +5,7 @@ public class Main {
 
         ForkJoinPool pool = new ForkJoinPool();
 
-        SimpleRecursionAction simplerecursiveaction = new SimpleRecursionAction(20);
+        SimpleRecursionAction simplerecursiveaction = new SimpleRecursionAction(300);
 
         pool.invoke(simplerecursiveaction);
     }
