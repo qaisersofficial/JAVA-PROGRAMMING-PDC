@@ -5,7 +5,7 @@ public class ThreadRunnable implements Runnable {
 
     public static void main(String[] args) {
         Runnable thread = new ThreadRunnable();
-        Thread th1 = new Thread(thread, "My new Thread");
+        Thread th1 = new Thread(thread, "zaeem");
        
         th1.start();
 
