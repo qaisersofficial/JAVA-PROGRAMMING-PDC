@@ -27,10 +27,11 @@ public class AppMax {
 
     private static long[] initializeNums() {
         Random random = new Random();
-        long[] nums = new long[30000000]; // 30 Million numbers
+        long[] nums = new long[10000]; // increase this value upto 30 Million numbers
         for (int i = 0; i < nums.length; ++i) {
-            nums[i] = random.nextInt(1000);
+            nums[i] = random.nextInt(10000000);
         }
         return nums;
     }
 }
+
