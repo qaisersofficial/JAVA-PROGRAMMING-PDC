@@ -1,0 +1,384 @@
+ DEBUG runtime  -  --MPJRun.java invoked--
+ DEBUG runtime  - [MPJRun.java]: processInput called ...
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - -dport: <40055>
+ DEBUG runtime  - -np: <4>
+ DEBUG runtime  - $MPJ_HOME: <C:\mpj-v0_44>
+ DEBUG runtime  - -dir: <null>
+ DEBUG runtime  - -dev: <multicore>
+ DEBUG runtime  - -psl: <131072>
+ DEBUG runtime  - jvmArgs.length: <6>
+ DEBUG runtime  - className : <HelloMPJ>
+ DEBUG runtime  - applicationClassPathEntry: <C:\Users\ghayas\eclipse-workspace\MPJTest>
+ DEBUG runtime  - -yarn: <false>
+ DEBUG runtime  - $HADOOP_HOME: <null>
+ DEBUG runtime  - -amMem: <null>
+ DEBUG runtime  - -amCores: <null>
+ DEBUG runtime  - -containerMem: <null>
+ DEBUG runtime  - -yarnQueue: <null>
+ DEBUG runtime  - -appName: <null>
+ DEBUG runtime  - -amPriority: <null>
+ DEBUG runtime  - -mpjContainerPriority: <null>
+ DEBUG runtime  - -hdfsFolder: <null>
+ DEBUG runtime  -  jvmArgs[0]: <-Dfile.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[1]: <-Dstdout.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[2]: <-Dstderr.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[3]: <-cp>
+ DEBUG runtime  -  jvmArgs[4]: <C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar>
+ DEBUG runtime  -  jvmArgs[5]: <-XX:+ShowCodeDetailsInExceptionMessages>
+ DEBUG runtime  - appArgs.length: <0>
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - className HelloMPJ
+ DEBUG runtime  - mpjHomeDir C:\mpj-v0_44
+ DEBUG runtime  - McDaemon is waiting to accept connections ... 
+ DEBUG runtime  - wdir C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - A client has connected
+ DEBUG runtime  - the daemon will start <4> threads
+ DEBUG runtime  - jArgs[0]=-Dfile.encoding=UTF-8
+ DEBUG runtime  - jArgs[1]=-Dstdout.encoding=UTF-8
+ DEBUG runtime  - jArgs[2]=-Dstderr.encoding=UTF-8
+ DEBUG runtime  - jArgs[3]=-cp
+ DEBUG runtime  - jArgs[4]=C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar
+ DEBUG runtime  - cp = C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - jArgs[5]=-XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - modified: jArgs[0]=-Dfile.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[1]=-Dstdout.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[2]=-Dstderr.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[3]=-cp
+ DEBUG runtime  - modified: jArgs[4]=C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - modified: jArgs[5]=-XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - 0: java
+ DEBUG runtime  - 1: -Dfile.encoding=UTF-8
+ DEBUG runtime  - 2: -Dstdout.encoding=UTF-8
+ DEBUG runtime  - 3: -Dstderr.encoding=UTF-8
+ DEBUG runtime  - 4: -cp
+ DEBUG runtime  - 5: C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - 6: -XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - 7: runtime.starter.MulticoreStarter
+ DEBUG runtime  - 8: C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - 9: 4
+ DEBUG runtime  - 10: smpdev
+ DEBUG runtime  - 11: useLocalLoader
+ DEBUG runtime  - 12: C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpi.jar
+ DEBUG runtime  - 13: HelloMPJ
+ DEBUG runtime  - creating process-builder object 
+ DEBUG runtime  - wdir =C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - starting the MultithreadStarter.
+ DEBUG runtime  - started the MultithreadStarter.
+ DEBUG runtime  - Stopping the output
+ DEBUG runtime  - outputting ...
+ DEBUG runtime  -  --MPJRun.java invoked--
+ DEBUG runtime  - [MPJRun.java]: processInput called ...
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - -dport: <40055>
+ DEBUG runtime  - -np: <4>
+ DEBUG runtime  - $MPJ_HOME: <C:\mpj-v0_44>
+ DEBUG runtime  - -dir: <null>
+ DEBUG runtime  - -dev: <multicore>
+ DEBUG runtime  - -psl: <131072>
+ DEBUG runtime  - jvmArgs.length: <6>
+ DEBUG runtime  - className : <HelloMPJ>
+ DEBUG runtime  - applicationClassPathEntry: <C:\Users\ghayas\eclipse-workspace\MPJTest>
+ DEBUG runtime  - -yarn: <false>
+ DEBUG runtime  - $HADOOP_HOME: <null>
+ DEBUG runtime  - -amMem: <null>
+ DEBUG runtime  - -amCores: <null>
+ DEBUG runtime  - -containerMem: <null>
+ DEBUG runtime  - -yarnQueue: <null>
+ DEBUG runtime  - -appName: <null>
+ DEBUG runtime  - -amPriority: <null>
+ DEBUG runtime  - -mpjContainerPriority: <null>
+ DEBUG runtime  - -hdfsFolder: <null>
+ DEBUG runtime  -  jvmArgs[0]: <-Dfile.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[1]: <-Dstdout.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[2]: <-Dstderr.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[3]: <-cp>
+ DEBUG runtime  -  jvmArgs[4]: <C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar>
+ DEBUG runtime  -  jvmArgs[5]: <-XX:+ShowCodeDetailsInExceptionMessages>
+ DEBUG runtime  - appArgs.length: <0>
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - className HelloMPJ
+ DEBUG runtime  - mpjHomeDir C:\mpj-v0_44
+ DEBUG runtime  - McDaemon is waiting to accept connections ... 
+ DEBUG runtime  - wdir C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - A client has connected
+ DEBUG runtime  - the daemon will start <4> threads
+ DEBUG runtime  - jArgs[0]=-Dfile.encoding=UTF-8
+ DEBUG runtime  - jArgs[1]=-Dstdout.encoding=UTF-8
+ DEBUG runtime  - jArgs[2]=-Dstderr.encoding=UTF-8
+ DEBUG runtime  - jArgs[3]=-cp
+ DEBUG runtime  - jArgs[4]=C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar
+ DEBUG runtime  - cp = C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - jArgs[5]=-XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - modified: jArgs[0]=-Dfile.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[1]=-Dstdout.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[2]=-Dstderr.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[3]=-cp
+ DEBUG runtime  - modified: jArgs[4]=C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - modified: jArgs[5]=-XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - 0: java
+ DEBUG runtime  - 1: -Dfile.encoding=UTF-8
+ DEBUG runtime  - 2: -Dstdout.encoding=UTF-8
+ DEBUG runtime  - 3: -Dstderr.encoding=UTF-8
+ DEBUG runtime  - 4: -cp
+ DEBUG runtime  - 5: C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - 6: -XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - 7: runtime.starter.MulticoreStarter
+ DEBUG runtime  - 8: C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - 9: 4
+ DEBUG runtime  - 10: smpdev
+ DEBUG runtime  - 11: useLocalLoader
+ DEBUG runtime  - 12: C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpi.jar
+ DEBUG runtime  - 13: HelloMPJ
+ DEBUG runtime  - creating process-builder object 
+ DEBUG runtime  - wdir =C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - starting the MultithreadStarter.
+ DEBUG runtime  - started the MultithreadStarter.
+ DEBUG runtime  - Stopping the output
+ DEBUG runtime  - outputting ...
+ DEBUG runtime  -  --MPJRun.java invoked--
+ DEBUG runtime  - [MPJRun.java]: processInput called ...
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - -dport: <40055>
+ DEBUG runtime  - -np: <4>
+ DEBUG runtime  - $MPJ_HOME: <C:\mpj-v0_44>
+ DEBUG runtime  - -dir: <null>
+ DEBUG runtime  - -dev: <multicore>
+ DEBUG runtime  - -psl: <131072>
+ DEBUG runtime  - jvmArgs.length: <6>
+ DEBUG runtime  - className : <HelloMPJ>
+ DEBUG runtime  - applicationClassPathEntry: <C:\Users\ghayas\eclipse-workspace\MPJTest>
+ DEBUG runtime  - -yarn: <false>
+ DEBUG runtime  - $HADOOP_HOME: <null>
+ DEBUG runtime  - -amMem: <null>
+ DEBUG runtime  - -amCores: <null>
+ DEBUG runtime  - -containerMem: <null>
+ DEBUG runtime  - -yarnQueue: <null>
+ DEBUG runtime  - -appName: <null>
+ DEBUG runtime  - -amPriority: <null>
+ DEBUG runtime  - -mpjContainerPriority: <null>
+ DEBUG runtime  - -hdfsFolder: <null>
+ DEBUG runtime  -  jvmArgs[0]: <-Dfile.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[1]: <-Dstdout.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[2]: <-Dstderr.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[3]: <-cp>
+ DEBUG runtime  -  jvmArgs[4]: <C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar>
+ DEBUG runtime  -  jvmArgs[5]: <-XX:+ShowCodeDetailsInExceptionMessages>
+ DEBUG runtime  - appArgs.length: <0>
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - className HelloMPJ
+ DEBUG runtime  - mpjHomeDir C:\mpj-v0_44
+ DEBUG runtime  - McDaemon is waiting to accept connections ... 
+ DEBUG runtime  - wdir C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - A client has connected
+ DEBUG runtime  - the daemon will start <4> threads
+ DEBUG runtime  - jArgs[0]=-Dfile.encoding=UTF-8
+ DEBUG runtime  - jArgs[1]=-Dstdout.encoding=UTF-8
+ DEBUG runtime  - jArgs[2]=-Dstderr.encoding=UTF-8
+ DEBUG runtime  - jArgs[3]=-cp
+ DEBUG runtime  - jArgs[4]=C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar
+ DEBUG runtime  - cp = C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - jArgs[5]=-XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - modified: jArgs[0]=-Dfile.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[1]=-Dstdout.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[2]=-Dstderr.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[3]=-cp
+ DEBUG runtime  - modified: jArgs[4]=C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - modified: jArgs[5]=-XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - 0: java
+ DEBUG runtime  - 1: -Dfile.encoding=UTF-8
+ DEBUG runtime  - 2: -Dstdout.encoding=UTF-8
+ DEBUG runtime  - 3: -Dstderr.encoding=UTF-8
+ DEBUG runtime  - 4: -cp
+ DEBUG runtime  - 5: C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - 6: -XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - 7: runtime.starter.MulticoreStarter
+ DEBUG runtime  - 8: C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - 9: 4
+ DEBUG runtime  - 10: smpdev
+ DEBUG runtime  - 11: useLocalLoader
+ DEBUG runtime  - 12: C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpi.jar
+ DEBUG runtime  - 13: HelloMPJ
+ DEBUG runtime  - creating process-builder object 
+ DEBUG runtime  - wdir =C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - starting the MultithreadStarter.
+ DEBUG runtime  - started the MultithreadStarter.
+ DEBUG runtime  - Stopping the output
+ DEBUG runtime  - outputting ...
+ DEBUG runtime  -  --MPJRun.java invoked--
+ DEBUG runtime  - [MPJRun.java]: processInput called ...
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - -dport: <40055>
+ DEBUG runtime  - -np: <4>
+ DEBUG runtime  - $MPJ_HOME: <C:\mpj-v0_44>
+ DEBUG runtime  - -dir: <null>
+ DEBUG runtime  - -dev: <multicore>
+ DEBUG runtime  - -psl: <131072>
+ DEBUG runtime  - jvmArgs.length: <6>
+ DEBUG runtime  - className : <HelloMPJ>
+ DEBUG runtime  - applicationClassPathEntry: <C:\Users\ghayas\eclipse-workspace\MPJTest>
+ DEBUG runtime  - -yarn: <false>
+ DEBUG runtime  - $HADOOP_HOME: <null>
+ DEBUG runtime  - -amMem: <null>
+ DEBUG runtime  - -amCores: <null>
+ DEBUG runtime  - -containerMem: <null>
+ DEBUG runtime  - -yarnQueue: <null>
+ DEBUG runtime  - -appName: <null>
+ DEBUG runtime  - -amPriority: <null>
+ DEBUG runtime  - -mpjContainerPriority: <null>
+ DEBUG runtime  - -hdfsFolder: <null>
+ DEBUG runtime  -  jvmArgs[0]: <-Dfile.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[1]: <-Dstdout.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[2]: <-Dstderr.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[3]: <-cp>
+ DEBUG runtime  -  jvmArgs[4]: <C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar>
+ DEBUG runtime  -  jvmArgs[5]: <-XX:+ShowCodeDetailsInExceptionMessages>
+ DEBUG runtime  - appArgs.length: <0>
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - className HelloMPJ
+ DEBUG runtime  - mpjHomeDir C:\mpj-v0_44
+ DEBUG runtime  - McDaemon is waiting to accept connections ... 
+ DEBUG runtime  - wdir C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - A client has connected
+ DEBUG runtime  - the daemon will start <4> threads
+ DEBUG runtime  - jArgs[0]=-Dfile.encoding=UTF-8
+ DEBUG runtime  - jArgs[1]=-Dstdout.encoding=UTF-8
+ DEBUG runtime  - jArgs[2]=-Dstderr.encoding=UTF-8
+ DEBUG runtime  - jArgs[3]=-cp
+ DEBUG runtime  - jArgs[4]=C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar
+ DEBUG runtime  - cp = C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - jArgs[5]=-XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - modified: jArgs[0]=-Dfile.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[1]=-Dstdout.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[2]=-Dstderr.encoding=UTF-8
+ DEBUG runtime  - modified: jArgs[3]=-cp
+ DEBUG runtime  - modified: jArgs[4]=C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - modified: jArgs[5]=-XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - 0: java
+ DEBUG runtime  - 1: -Dfile.encoding=UTF-8
+ DEBUG runtime  - 2: -Dstdout.encoding=UTF-8
+ DEBUG runtime  - 3: -Dstderr.encoding=UTF-8
+ DEBUG runtime  - 4: -cp
+ DEBUG runtime  - 5: C:\mpj-v0_44/lib/smpdev.jar;C:\mpj-v0_44/lib/xdev.jar;C:\mpj-v0_44/lib/mpjbuf.jar;C:\mpj-v0_44/lib/loader2.jar;C:\mpj-v0_44/lib/starter.jar;C:\mpj-v0_44/lib/mpiExp.jar
+ DEBUG runtime  - 6: -XX:+ShowCodeDetailsInExceptionMessages
+ DEBUG runtime  - 7: runtime.starter.MulticoreStarter
+ DEBUG runtime  - 8: C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - 9: 4
+ DEBUG runtime  - 10: smpdev
+ DEBUG runtime  - 11: useLocalLoader
+ DEBUG runtime  - 12: C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpi.jar
+ DEBUG runtime  - 13: HelloMPJ
+ DEBUG runtime  - creating process-builder object 
+ DEBUG runtime  - wdir =C:\Users\ghayas\eclipse-workspace\MPJTest
+ DEBUG runtime  - starting the MultithreadStarter.
+ DEBUG runtime  - started the MultithreadStarter.
+ DEBUG runtime  - Stopping the output
+ DEBUG runtime  - outputting ...
+ DEBUG runtime  -  --MPJRun.java invoked--
+ DEBUG runtime  - [MPJRun.java]: processInput called ...
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - -dport: <40055>
+ DEBUG runtime  - -np: <2>
+ DEBUG runtime  - $MPJ_HOME: <C:\mpj-v0_44>
+ DEBUG runtime  - -dir: <null>
+ DEBUG runtime  - -dev: <niodev>
+ DEBUG runtime  - -psl: <131072>
+ DEBUG runtime  - jvmArgs.length: <6>
+ DEBUG runtime  - className : <HelloMPJ>
+ DEBUG runtime  - applicationClassPathEntry: <C:\Users\ghayas\eclipse-workspace\MPJTest>
+ DEBUG runtime  - -yarn: <false>
+ DEBUG runtime  - $HADOOP_HOME: <null>
+ DEBUG runtime  - -amMem: <null>
+ DEBUG runtime  - -amCores: <null>
+ DEBUG runtime  - -containerMem: <null>
+ DEBUG runtime  - -yarnQueue: <null>
+ DEBUG runtime  - -appName: <null>
+ DEBUG runtime  - -amPriority: <null>
+ DEBUG runtime  - -mpjContainerPriority: <null>
+ DEBUG runtime  - -hdfsFolder: <null>
+ DEBUG runtime  -  jvmArgs[0]: <-Dfile.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[1]: <-Dstdout.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[2]: <-Dstderr.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[3]: <-cp>
+ DEBUG runtime  -  jvmArgs[4]: <C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar>
+ DEBUG runtime  -  jvmArgs[5]: <-XX:+ShowCodeDetailsInExceptionMessages>
+ DEBUG runtime  - appArgs.length: <0>
+ DEBUG runtime  - ###########################
+ DEBUG runtime  -  --MPJRun.java invoked--
+ DEBUG runtime  - [MPJRun.java]: processInput called ...
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - -dport: <40055>
+ DEBUG runtime  - -np: <2>
+ DEBUG runtime  - $MPJ_HOME: <C:\mpj-v0_44>
+ DEBUG runtime  - -dir: <null>
+ DEBUG runtime  - -dev: <niodev>
+ DEBUG runtime  - -psl: <131072>
+ DEBUG runtime  - jvmArgs.length: <6>
+ DEBUG runtime  - className : <HelloMPJ>
+ DEBUG runtime  - applicationClassPathEntry: <C:\Users\ghayas\eclipse-workspace\MPJTest>
+ DEBUG runtime  - -yarn: <false>
+ DEBUG runtime  - $HADOOP_HOME: <null>
+ DEBUG runtime  - -amMem: <null>
+ DEBUG runtime  - -amCores: <null>
+ DEBUG runtime  - -containerMem: <null>
+ DEBUG runtime  - -yarnQueue: <null>
+ DEBUG runtime  - -appName: <null>
+ DEBUG runtime  - -amPriority: <null>
+ DEBUG runtime  - -mpjContainerPriority: <null>
+ DEBUG runtime  - -hdfsFolder: <null>
+ DEBUG runtime  -  jvmArgs[0]: <-Dfile.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[1]: <-Dstdout.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[2]: <-Dstderr.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[3]: <-cp>
+ DEBUG runtime  -  jvmArgs[4]: <C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar>
+ DEBUG runtime  -  jvmArgs[5]: <-XX:+ShowCodeDetailsInExceptionMessages>
+ DEBUG runtime  - appArgs.length: <0>
+ DEBUG runtime  - ###########################
+ DEBUG runtime  -  --MPJRun.java invoked--
+ DEBUG runtime  - [MPJRun.java]: processInput called ...
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - -dport: <40055>
+ DEBUG runtime  - -np: <2>
+ DEBUG runtime  - $MPJ_HOME: <C:\mpj-v0_44>
+ DEBUG runtime  - -dir: <null>
+ DEBUG runtime  - -dev: <niodev>
+ DEBUG runtime  - -psl: <131072>
+ DEBUG runtime  - jvmArgs.length: <6>
+ DEBUG runtime  - className : <HelloMPJ>
+ DEBUG runtime  - applicationClassPathEntry: <C:\Users\ghayas\eclipse-workspace\MPJTest>
+ DEBUG runtime  - -yarn: <false>
+ DEBUG runtime  - $HADOOP_HOME: <null>
+ DEBUG runtime  - -amMem: <null>
+ DEBUG runtime  - -amCores: <null>
+ DEBUG runtime  - -containerMem: <null>
+ DEBUG runtime  - -yarnQueue: <null>
+ DEBUG runtime  - -appName: <null>
+ DEBUG runtime  - -amPriority: <null>
+ DEBUG runtime  - -mpjContainerPriority: <null>
+ DEBUG runtime  - -hdfsFolder: <null>
+ DEBUG runtime  -  jvmArgs[0]: <-Dfile.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[1]: <-Dstdout.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[2]: <-Dstderr.encoding=UTF-8>
+ DEBUG runtime  -  jvmArgs[3]: <-cp>
+ DEBUG runtime  -  jvmArgs[4]: <C:\Users\ghayas\eclipse-workspace\MPJTest\bin;C:\mpj-v0_44\lib\log4j-1.2.11.jar;C:\mpj-v0_44\lib\mpj.jar>
+ DEBUG runtime  -  jvmArgs[5]: <-XX:+ShowCodeDetailsInExceptionMessages>
+ DEBUG runtime  - appArgs.length: <0>
+ DEBUG runtime  - ###########################
+ DEBUG runtime  - Processes Requested 2 are greater than than machines 1
+ DEBUG runtime  - divisor 2
+ DEBUG runtime  - remainder 0
+ DEBUG runtime  - procPerMachineTable==>{127.0.0.1=2}
+ DEBUG runtime  - conf file contents #temp line;#Number of Processes;2;#Protocol Switch Limit;131072;#Entry, HOST_NAME/IP@READPORT@WRITEPORT@RANK@DEBUGPORT;127.0.0.1@0@0@0@0;127.0.0.1@0@0@1@2
+ DEBUG runtime  - Connecting to localhost@40055
+ DEBUG runtime  - procsPerMachineTable {127.0.0.1=2}
+ INFO  runtime  - Machine Name: localhost Starting Rank: 0 Process Count: 2
+ DEBUG runtime  - Sending to Socket[addr=localhost/127.0.0.1,port=40055,localport=52607]
+ DEBUG runtime  - procsPerMachineTable {127.0.0.1=2}
+ DEBUG runtime  - [MPJRun.java]:Creating server..
+ DEBUG runtime  - [MPJRun.java]:Waiting for <2> to connect
+ DEBUG runtime  - Socket 192.168.0.102 connected to share Rank and Ports
+ DEBUG runtime  - Socket 192.168.0.102 connected to share Rank and Ports
+ DEBUG runtime  - Sending info to Socket 192.168.0.102
+Info: #Peer Information;192.168.0.102@32137@26604@0@0;192.168.0.102@37161@30315@1@0
+ DEBUG runtime  - Sending info to Socket 192.168.0.102
+Info: #Peer Information;192.168.0.102@32137@26604@0@0;192.168.0.102@37161@30315@1@0
