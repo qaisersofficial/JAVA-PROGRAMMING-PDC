@@ -1,7 +1,7 @@
 
 public class CacheLocality2 {
     public static void main(String[] args) {
-        int n = 4200;
+        int n = 30000;
         int[][] matrix = new int[n][n];
 
         // Initialize the matrix
@@ -11,7 +11,7 @@ public class CacheLocality2 {
             }
         }
 
-        long sum = 0;
+        long sum = 5256865499L; // Initialize sum to a large value to avoid optimization
         long start = System.nanoTime();
 
         // Row-wise access

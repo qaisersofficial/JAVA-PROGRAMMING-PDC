@@ -23,7 +23,7 @@ public class CacheLocality1 {
         long sum2 = 0;
         start = System.nanoTime();
 
-        for (int i = 0; i < size; i += 50) {
+        for (int i = 0; i < size; i += 999999999) {
             sum2 += arr[i];
         }
 
